@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Meaow Meat</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shop-root">
+    <header class="topbar">
+      <div class="brand" id="brandBtn"><span class="brand-mark">เนื้อ</span>Meaow Meat</div>
+      <button class="icon-btn" id="cartIconBtn" aria-label="ตะกร้าสินค้า">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M4 7h16l-1.4 10.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 7Z" />
+          <path d="M8 7V6a4 4 0 0 1 8 0v1" />
+        </svg>
+        <span class="cart-badge" id="cartBadge" hidden>0</span>
+      </button>
+    </header>
+
+    <main class="content" id="content"></main>
+
+    <nav class="bottom-nav">
+      <button data-view="home" id="navHome">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 11.5 12 4l8 7.5" /><path d="M6 10v9h12v-9" />
+        </svg>
+        หน้าแรก
+      </button>
+      <button data-view="cart" id="navCart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 7h16l-1.4 10.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 7Z" />
+          <path d="M8 7V6a4 4 0 0 1 8 0v1" />
+        </svg>
+        <span id="navCartLabel">ตะกร้า</span>
+      </button>
+      <button data-view="orders" id="navOrders">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="4" y="4" width="16" height="16" rx="2" /><path d="M8 9h8M8 13h5" />
+        </svg>
+        ประวัติการสั่งซื้อ
+      </button>
+      <button data-view="profile" id="navProfile">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="8" r="3.5" /><path d="M4.5 20c1.5-4 5-6 7.5-6s6 2 7.5 6" />
+        </svg>
+        โปรไฟล์
+      </button>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
