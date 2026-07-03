@@ -438,7 +438,7 @@ function renderLogin() {
 
   return `
     <div class="login-view">
-      <div class="login-logo"><span class="brand-mark">เนื้อ</span>ร้านเนื้อสด</div>
+      <div class="login-logo"><span class="brand-mark"></span>Meaow Meat</div>
       <div class="login-subtitle">เข้าสู่ระบบเพื่อเลือกซื้อเนื้อสดคุณภาพ</div>
 
       <div class="login-card">
